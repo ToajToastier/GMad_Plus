@@ -11,6 +11,16 @@ GMad+ is an independent tool and is not affiliated with or endorsed by Facepunch
 
 GMad+ has a command-based file, with some actions you can do with:
 
+| Option | Description |
+|---|---|
+| `-o`, `--out <folder>` | Output folder. Each addon goes into `<folder>\<addon name>`. Default: next to the input |
+| `--only <list>` | What to extract: any of `sounds`, `images`, `other`, separated by commas. Default: all three |
+| `--no-png` | Do not convert images to PNG |
+| `--keep-originals` | Keep the original image files next to the PNGs |
+| `--flatten` | Use flat `sounds`, `images` and `other` folders |
+| `--list` | List the files inside an addon and exit |
+| `-h`, `--help` | Show the help text |
+
 Examples:
  
 ```
