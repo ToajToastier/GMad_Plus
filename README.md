@@ -5,7 +5,7 @@ GMad+ unpacks Garry's Mod addon files (`.gma`). It comes as a small native Windo
 ## License
 Released under the MIT License. See `LICENSE`.
 
-GMad+ is an independent tool and is not affiliated with or endorsed by Facepunch Studios or Garry's Mod.
+**GMad+ IS AN INDEPENDENT TOOL CREATED BY ME AND IS NOT AFFILIATED WITH OR ENDORSED BY FACEPUNCH STUDIOS OR GARRY'S MOD.**
 
 ## Command-Line Version
 
